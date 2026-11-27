@@ -1,0 +1,6 @@
+{
+  "name": "Indian Recipes",
+  "description": "A digital cookbook featuring authentic recipes from different states of India in English and Hindi. Created by Sumit Meher.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
